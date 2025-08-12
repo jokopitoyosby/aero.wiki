@@ -9,7 +9,7 @@
   - Authenticate and receive a JWT token.
   - Request body:
     ```json
-    { "username": "user@example.com", "password": "secret" }
+    { "login": "user@example.com", "password": "secret" }
     ```
   - Response (success):
     ```json
